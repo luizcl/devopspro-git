@@ -1,2 +1,5 @@
 logs/
-bin/
+bin/ 
+**/bin # qualquer ocorrência anterior a determinada pra ser ignorada
+!bin/*.log # A exclamação representa negação (exceção)
+teste # Sem / qualquer ocorrência vai ser considerada, seja de arquivo ou pasta.
