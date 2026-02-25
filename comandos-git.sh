@@ -85,3 +85,10 @@ git tag -a v1.0 -m "Versão 1.0" e1cbbaa3210c5e6d887970246265b0f578e66f3e
 
 # Removendo uma tag
 git tag -d v1.0
+
+# Criando uma branch no repositorio remoto
+git checkout -b featureteste
+echo "Nova linha repo remoto" >> main.txt
+git add .
+git commit -m "Teste branch no repositorio remoto"
+git push --set-upstream origin featureteste
